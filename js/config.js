@@ -1,6 +1,6 @@
 // Everything denki changes by hand lives here and in data/donors.json.
-export const DONATE_URL = 'https://www.privat24.ua/send/l1tk2';   // link to the PrivatBank envelope, starts with https://
-export const PRICE_TEXT = 'Ukrainian bank page. English is at the bottom'; // shown next to the donate button once the link is set
+export const DONATE_URL = 'https://ko-fi.com/denkinaii'; // where the donate button leads, starts with https://
+export const PRICE_TEXT = '1 ramen = $5 on Ko-fi'; // shown next to the donate button once the link is set
 export const YOUTUBE_URL = 'https://www.youtube.com/@deenkinaii';
 export const TIKTOK_URL = 'https://www.tiktok.com/@denkinaii';
 
